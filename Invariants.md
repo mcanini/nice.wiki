@@ -2,9 +2,9 @@ Invariants are used to check correctness properties during NICE execution.
 They collect data during the transitions explored by the  model checker and check for violations.
 
 The following invariants represent well-behaved networks and correct use of the NOX API. They are enabled by default for all applications:
-  * !NoDrop: packets should never get dropped (aka no black holes)
-  * !NoForgottenPackets: no packets should be left in the switch buffers by the controller
-  * !ReturnContinueStop: the packet_in handler should always return either `CONTINUE` or `STOP` (NOX API check)
+  * NoDrop: packets should never get dropped (aka no black holes)
+  * NoForgottenPackets: no packets should be left in the switch buffers by the controller
+  * ReturnContinueStop: the packet_in handler should always return either `CONTINUE` or `STOP` (NOX API check)
 
 Applications can add their own invariants to check properties specific to their behavior.
 
